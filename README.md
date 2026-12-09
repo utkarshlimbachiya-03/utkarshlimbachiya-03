@@ -129,16 +129,8 @@ University of Mumbai | 2020–2024
 - HackerRank SQL Basic
 - Complete Python Bootcamp
 
-**Publication:** *Emotional Detection and Music Recommendation System Based on User Facial Expression* — IARJSET, April 2024.
+**Publication:** [Emotional Detection and Music Recommendation System Based on User Facial Expression](https://iarjset.com/papers/emotional-detection-and-music-recommendation-system-based-on-user-facial-expression/) — IARJSET, April 2024.
 
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=utkarshlimbachiya-03&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshlimbachiya-03&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
-
-</div>
 
 ## Beyond the tools
 
