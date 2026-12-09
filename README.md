@@ -12,13 +12,6 @@
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <img src="https://img.shields.io/badge/LOCATION-United%20Kingdom-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="United Kingdom"/>
-  <a href="https://www.qmul.ac.uk/" target="_blank">
-    <img
-      src="https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Mary_University_of_London_coat_of_arms.svg"
-      alt="Queen Mary University of London"
-      height="45"
-    />
-  </a>
   <img
     src="https://img.shields.io/badge/MSc-Big_Data_Science%20%7C%20Distinction-6f42c1?style=for-the-badge"
     alt="MSc Big Data Science with Distinction"
