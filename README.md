@@ -1,20 +1,21 @@
-from pathlib import Path
+<div align="center">
 
-content = r"""<div align="center">
-
-# Hi, I'm Utkarsh 👋
+# Hi, I'm Utkarsh Limbachiya 👋
 
 ### I work with data — turning raw records into reliable datasets, useful insights, and better decisions.
 
 **Data • Analytics • Engineering • Problem Solving**
 
 <p>
+  <img src="https://komarev.com/ghpvc/?username=utkarshlimbachiya-03&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views"/>
   <a href="https://github.com/utkarshlimbachiya-03">
-    <img src="https://img.shields.io/badge/GitHub-utkarshlimbachiya--03-181717?style=flat&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
-  <img src="https://img.shields.io/badge/Based_in-United_Kingdom-1f6feb?style=flat" alt="Based in the United Kingdom"/>
-  <img src="https://img.shields.io/badge/MSc-Big_Data_Science-6f42c1?style=flat" alt="MSc Big Data Science"/>
+  <img src="https://img.shields.io/badge/LOCATION-United%20Kingdom-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="United Kingdom"/>
+  <img src="https://img.shields.io/badge/EDUCATION-MSc%20with%20Distinction-6f42c1?style=for-the-badge&logo=academia&logoColor=white" alt="MSc with Distinction"/>
 </p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=1F6FEB&center=true&vCenter=true&width=650&lines=Exploring+data.+Finding+patterns.;Building+reliable+data+workflows.;Turning+analysis+into+actionable+insights." alt="Typing introduction"/>
 
 </div>
 
@@ -29,6 +30,20 @@ My work spans data analysis, database management, Python development, data prepa
 I have completed an **MSc in Big Data Science with Distinction** at Queen Mary University of London. I use this space to document projects, experiment with tools, and share what I learn along the way.
 
 ## What I work with
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,azure,git,github,vscode&perline=7" alt="Python, MySQL, PostgreSQL, Azure, Git, GitHub and VS Code"/>
+
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=111111" alt="DuckDB"/>
+  <img src="https://img.shields.io/badge/Databricks-EA3E3E?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+</p>
+
+</div>
 
 | Area | Tools and technologies |
 |---|---|
@@ -105,6 +120,15 @@ University of Mumbai | 2020–2024
 
 **Publication:** *Emotional Detection and Music Recommendation System Based on User Facial Expression* — IARJSET, April 2024.
 
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=utkarshlimbachiya-03&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshlimbachiya-03&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+
+</div>
+
 ## Beyond the tools
 
 I believe good data work is not just about writing queries or building dashboards. It is about asking the right questions, checking assumptions, understanding data limitations and communicating findings clearly.
@@ -120,8 +144,3 @@ I am continuously developing my skills, building practical projects and learning
 If something here interests you, feel free to explore the repositories, share feedback, or connect.
 
 </div>
-"""
-
-path = Path("/mnt/data/README.md")
-path.write_text(content, encoding="utf-8")
-print(f"Created {path} ({path.stat().st_size} bytes)")
