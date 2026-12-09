@@ -7,7 +7,6 @@
 **Data • Analytics • Engineering • Problem Solving**
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=utkarshlimbachiya-03&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views"/>
   <a href="https://github.com/utkarshlimbachiya-03">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
