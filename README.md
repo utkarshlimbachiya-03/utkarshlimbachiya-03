@@ -12,7 +12,6 @@
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <img src="https://img.shields.io/badge/LOCATION-United%20Kingdom-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="United Kingdom"/>
-<p align="left">
   <a href="https://www.qmul.ac.uk/" target="_blank">
     <img
       src="https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Mary_University_of_London_coat_of_arms.svg"
