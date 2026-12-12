@@ -36,7 +36,7 @@ I have completed an **MSc in Big Data Science with Distinction** at Queen Mary U
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,azure,git,github,microsoftsqlserver,vscode&perline=7" alt="Python, MySQL, Azure, Git, GitHub, Microsoft SQL Server and VS Code"/>
+<img src="https://skillicons.dev/icons?i=python,mysql,azure,git,github,vscode&perline=7" alt="Python, MySQL, Azure, Git, GitHub and VS Code"/>
 
 <p>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI"/>
